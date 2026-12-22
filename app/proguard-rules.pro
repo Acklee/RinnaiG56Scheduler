@@ -1,0 +1,2 @@
+-keep class com.rinnai.g56scheduler.rinnai.** { *; }
+-keep class com.rinnai.g56scheduler.data.** { *; }

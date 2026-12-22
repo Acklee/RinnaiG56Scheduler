@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">林内G56定时助手</string>
+    <string name="channel_service_name">定时切换执行服务</string>
+    <string name="channel_result_name">模式切换结果通知</string>
+</resources>
